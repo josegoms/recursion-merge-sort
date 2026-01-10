@@ -25,6 +25,3 @@ function fibsInt(size) {
 
     return sequence;
 }
-
-let test = fibsInt(10);
-console.log(test);
