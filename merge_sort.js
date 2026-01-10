@@ -33,6 +33,6 @@ function mergeSort(arr) {
         }
     }
 
-    //Return result array stacked
+    //Return result array stack by stack
     return merged;
 }
